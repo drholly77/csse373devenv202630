@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WrapperLib.vcxproj" Id="f9613372-0412-4087-8055-58b84ca7c885" />
+</Solution>

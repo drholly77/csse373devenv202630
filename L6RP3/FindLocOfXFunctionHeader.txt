@@ -1,0 +1,19 @@
+//
+// For Part 3 - use the following header:
+//
+
+template <class T, class QueueOfT, Boolean(*areEqual)(T&, T&)>
+Integer FindLocOfXCapability1<T, QueueOfT, areEqual>::findLocOfX(T& x)
+//! restores self, x
+//! requires: <x> is substring of self
+//! ensures: there exists k :Integer ((0 <= k < |#self|) and (<x> = #self[k,k+1)) and 
+//!          (findLocationOfX = k))
+
+// "Just in time C++" note on the function header above:
+// You'll see that it has 3 template parameters, T, QueueOfT, and a Boolean function called areEqual
+// The areEqual function returns true if the two parameters of type T are equal, false otherwise
+
+// What's new here is how C++ passes functions during template instantiation
+// The '*' in front of areEqual in the header means that what is passed is a pointer (address to)
+// where the actual function is located in memory
+

@@ -1,0 +1,10 @@
+//
+// For Part 2 - use the following header:
+//
+
+template <class T, class QueueOfT>
+void InjectCapability1<T, QueueOfT>::inject(T& x) 
+//! updates self
+//! clears x
+//! ensures: self = <#x> * #self
+

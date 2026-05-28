@@ -1,0 +1,43 @@
+UT01Constructor: Sequence4();
+	outgoing: s1 = <>
+     Passed: 1
+UT02Clear: s1.clear();
+	incoming: s1 = <>
+	outgoing: s1 = <>
+     Passed: 1
+UT03TransferFrom: s1.transferFrom(s2);
+	incoming: s1 = <> and s2 = <>
+	outgoing: s1 = <> and s2 = <>
+     Passed: 1
+UT04Assignment: s1 = s2;
+	incoming: s1 = <> and s2 = <>
+	outgoing: s1 = <> and s2 = <>
+     Passed: 1
+UT05Add: s1.add(pos, k);
+	incoming: s1 = <> and pos = 0 and k = 15
+	outgoing: s1 = <15> and pos = 0 and k = 0
+     Passed: 1
+UT06Remove: s1.remove(pos, k);
+	incoming: s1 = <10,20,30> and pos = 1 and k = 0
+	outgoing: s1 = <10,30> and pos = 1 and k = 20
+     Passed: 1
+UT07ReplaceEntry: s1.replaceEntry(pos, k);
+	incoming: s1 = <10,20,30> and pos = 2 and k = -30
+	outgoing: s1 = <10,20,-30> and pos = 2 and k = 30
+     Passed: 1
+UT08Entry: s1.entry(pos);
+	incoming: s1 = <10,20,30> and pos = 2
+	outgoing: s1 = <10,20,30> and pos = 2
+     Passed: 1
+UT09Append: s2.append(s1);
+	incoming: s1 = <30,40> and s2 = <10,20>
+	outgoing: s1 = <> and s2 = <10,20,30,40>
+     Passed: 1
+UT10Split: s2.split(pos, s1);
+	incoming: s1 = <-30> and pos = 1 and s2 = <10,20,30,40>
+	outgoing: s1 = <20,30,40> and pos = 1 and s2 = <10>
+     Passed: 1
+UT11Length: s1.length();
+	incoming: s1 = <>
+	outgoing: s1 = <>
+     Passed: 1

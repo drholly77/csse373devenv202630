@@ -1,0 +1,30 @@
+# Compiled source #
+###################
+*.idb
+*.pdb
+*.lib
+*.obj
+*.db
+*.pdb
+*.ipch
+*.pch
+*.log
+*.exe
+Debug/
+Release/
+
+# VS Profile Output Files #
+###########################
+*.vsp
+
+# OS generated files #
+######################
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+# VS random temp stuff #
+# https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
+########################
+**/.vs/**
+.vs/**

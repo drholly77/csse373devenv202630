@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="QueueSlinky.vcxproj" Id="817d069b-38a2-40aa-b68b-79b207a3b5e7" />
+</Solution>

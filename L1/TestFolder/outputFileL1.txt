@@ -1,0 +1,634 @@
+Running Test Scripts 
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\01-addS1.txt 
+*** 
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s1.add(0, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s1.add(1, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 2:
+Enter text string:
+s1.add(2, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 3:
+Enter text string:
+s1.add(3, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 4:
+Enter text string:
+s1.add(4, x); executed.
+x = ""
+
+Display which Sequence? 1 or 2:
+s1 = <"zero","one","two","three","four">
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\02-addS2.txt 
+*** 
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s2.add(0, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s2.add(1, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 2:
+Enter text string:
+s2.add(1, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 3:
+Enter text string:
+s2.add(3, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 4:
+Enter text string:
+s2.add(3, x); executed.
+x = ""
+
+Display which Sequence? 1 or 2:
+s2 = <"zero","one","two","three","four">
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\03-clearS1.txt 
+*** 
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s1.add(0, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s1.add(1, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 2:
+Enter text string:
+s1.add(2, x); executed.
+x = ""
+
+Display which Sequence? 1 or 2:
+s1 = <"zero","one","two">
+
+Clear which Sequence? 1 or 2:
+s1.clear(); executed.
+
+Length of which Sequence? 1 or 2:
+|s1| = 0
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\04-clearS2.txt 
+*** 
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s2.add(0, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s2.add(1, x); executed.
+x = ""
+
+Display which Sequence? 1 or 2:
+s2 = <"zero","two">
+
+Clear which Sequence? 1 or 2:
+s2.clear(); executed.
+
+Length of which Sequence? 1 or 2:
+|s2| = 0
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\05-lengthS1.txt 
+*** 
+
+Length of which Sequence? 1 or 2:
+|s1| = 0
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s1.add(0, x); executed.
+x = ""
+
+Length of which Sequence? 1 or 2:
+|s1| = 1
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s1.add(1, x); executed.
+x = ""
+
+Length of which Sequence? 1 or 2:
+|s1| = 2
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 2:
+Enter text string:
+s1.add(2, x); executed.
+x = ""
+
+Length of which Sequence? 1 or 2:
+|s1| = 3
+
+Display which Sequence? 1 or 2:
+s1 = <"cero","uno","dos">
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\06-lengthS2.txt 
+*** 
+
+Length of which Sequence? 1 or 2:
+|s2| = 0
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s2.add(0, x); executed.
+x = ""
+
+Length of which Sequence? 1 or 2:
+|s2| = 1
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s2.add(1, x); executed.
+x = ""
+
+Length of which Sequence? 1 or 2:
+|s2| = 2
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 2:
+Enter text string:
+s2.add(2, x); executed.
+x = ""
+
+Length of which Sequence? 1 or 2:
+|s2| = 3
+
+Display which Sequence? 1 or 2:
+s2 = <"Zero","One","Two">
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\07-removeS1.txt 
+*** 
+
+Remove from which Sequence? 1 or 2:
+Error: |s1| = 0 - cannot remove from an empty sequence.
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s1.add(0, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s1.add(1, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 2:
+Enter text string:
+s1.add(2, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 3:
+Enter text string:
+s1.add(3, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 4:
+Enter text string:
+s1.add(4, x); executed.
+x = ""
+
+Remove from which Sequence? 1 or 2:
+At which position? 0 .. 4:
+
+s1.remove(0, x); executed.
+x = "zero"
+
+Remove from which Sequence? 1 or 2:
+At which position? 0 .. 3:
+
+s1.remove(3, x); executed.
+x = "four"
+
+Remove from which Sequence? 1 or 2:
+At which position? 0 .. 2:
+
+s1.remove(1, x); executed.
+x = "two"
+
+Display which Sequence? 1 or 2:
+s1 = <"one","three">
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\08-removeS2.txt 
+*** 
+
+Remove from which Sequence? 1 or 2:
+Error: |s2| = 0 - cannot remove from an empty sequence.
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s2.add(0, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s2.add(1, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 2:
+Enter text string:
+s2.add(2, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 3:
+Enter text string:
+s2.add(3, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 4:
+Enter text string:
+s2.add(4, x); executed.
+x = ""
+
+Remove from which Sequence? 1 or 2:
+At which position? 0 .. 4:
+
+s2.remove(0, x); executed.
+x = "zero"
+
+Remove from which Sequence? 1 or 2:
+At which position? 0 .. 3:
+
+s2.remove(3, x); executed.
+x = "four"
+
+Remove from which Sequence? 1 or 2:
+At which position? 0 .. 2:
+
+s2.remove(1, x); executed.
+x = "two"
+
+Display which Sequence? 1 or 2:
+s2 = <"one","three">
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\09-accessS1.txt 
+*** 
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s1.add(0, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s1.add(1, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 2:
+Enter text string:
+s1.add(2, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 3:
+Enter text string:
+s1.add(3, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 4:
+Enter text string:
+s1.add(4, x); executed.
+x = ""
+
+Display which Sequence? 1 or 2:
+s1 = <"cero","uno","dos","tres","cuatro">
+
+Access entry in which Sequence? 1 or 2:
+At which position? 0 .. 4:
+s1.entry(0) = "cero"
+
+Access entry in which Sequence? 1 or 2:
+At which position? 0 .. 4:
+s1.entry(1) = "uno"
+
+Access entry in which Sequence? 1 or 2:
+At which position? 0 .. 4:
+s1.entry(2) = "dos"
+
+Access entry in which Sequence? 1 or 2:
+At which position? 0 .. 4:
+s1.entry(3) = "tres"
+
+Access entry in which Sequence? 1 or 2:
+At which position? 0 .. 4:
+s1.entry(4) = "cuatro"
+
+Length of which Sequence? 1 or 2:
+|s1| = 5
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\10-accessS2.txt 
+*** 
+
+Access entry in which Sequence? 1 or 2:
+Error: |s2| = 0 - cannot access an empty sequence.
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s2.add(0, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s2.add(0, x); executed.
+x = ""
+
+Display which Sequence? 1 or 2:
+s2 = <"zero","one">
+
+Access entry in which Sequence? 1 or 2:
+At which position? 0 .. 1:
+s2.entry(0) = "zero"
+
+Access entry in which Sequence? 1 or 2:
+At which position? 0 .. 1:
+s2.entry(1) = "one"
+
+Length of which Sequence? 1 or 2:
+|s2| = 2
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\11-replaceEntryS1.txt 
+*** 
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s1.add(0, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s1.add(1, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 2:
+Enter text string:
+s1.add(2, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 3:
+Enter text string:
+s1.add(3, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 4:
+Enter text string:
+s1.add(4, x); executed.
+x = ""
+
+Display which Sequence? 1 or 2:
+s1 = <"cero","uno","dos","tres","cuatro">
+
+Replace entry in which Sequence? 1 or 2:
+At which position? 0 .. 4:
+Enter text string:
+s1.replaceEntry(0, x); executed.
+x = "cero"
+
+Replace entry in which Sequence? 1 or 2:
+At which position? 0 .. 4:
+Enter text string:
+s1.replaceEntry(1, x); executed.
+x = "uno"
+
+Replace entry in which Sequence? 1 or 2:
+At which position? 0 .. 4:
+Enter text string:
+s1.replaceEntry(2, x); executed.
+x = "dos"
+
+Replace entry in which Sequence? 1 or 2:
+At which position? 0 .. 4:
+Enter text string:
+s1.replaceEntry(3, x); executed.
+x = "tres"
+
+Display which Sequence? 1 or 2:
+s1 = <"Zero","One","Two","Three","cuatro">
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\12-replaceEntryS2.txt 
+*** 
+
+Replace entry in which Sequence? 1 or 2:
+Error: |s2| = 0 - cannot replace an entry in an empty sequence.
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\13-transferFromQ1V1.txt 
+*** 
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s1.add(0, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s1.add(1, x); executed.
+x = ""
+
+Transfer from which Sequence? 1 or 2:
+
+s2.transferFrom(s1); executed.
+
+Unknown command: 2
+Please reenter your command
+
+Display which Sequence? 1 or 2:
+s1 = <>
+
+Display which Sequence? 1 or 2:
+s2 = <"three","four">
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\14-transferFromQ1V2.txt 
+*** 
+
+Transfer from which Sequence? 1 or 2:
+
+s2.transferFrom(s1); executed.
+
+Unknown command: 1
+Please reenter your command
+
+Unknown command: 1
+Please reenter your command
+
+Unknown command: 2
+Please reenter your command
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\15-copyS1V1.txt 
+*** 
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s1.add(0, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s1.add(1, x); executed.
+x = ""
+
+Copy which Sequence? 1 or 2:
+s2 = s1; executed.
+
+Unknown command: 2
+Please reenter your command
+
+Display which Sequence? 1 or 2:
+s1 = <"three","four">
+
+Display which Sequence? 1 or 2:
+s2 = <"three","four">
+
+Quit Command Interpreter
+end program
+### 
+run script: C:\Users\hollings\source\repos\csse373devenv202630-drholly77\L1\TestFolder\..\TestScripts\16-copyS1V2.txt 
+*** 
+
+Copy which Sequence? 1 or 2:
+s2 = s1; executed.
+
+Unknown command: 1
+Please reenter your command
+
+Unknown command: 1
+Please reenter your command
+
+Unknown command: 2
+Please reenter your command
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 0:
+Enter text string:
+s2.add(0, x); executed.
+x = ""
+
+Add to which Sequence? 1 or 2:
+At which position? 0 .. 1:
+Enter text string:
+s2.add(1, x); executed.
+x = ""
+
+Display which Sequence? 1 or 2:
+s2 = <"uno","dos">
+
+Copy which Sequence? 1 or 2:
+s1 = s2; executed.
+
+Unknown command: 1
+Please reenter your command
+
+Display which Sequence? 1 or 2:
+s1 = <"uno","dos">
+
+Display which Sequence? 1 or 2:
+s2 = <"uno","dos">
+
+Quit Command Interpreter
+end program
